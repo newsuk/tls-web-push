@@ -1,0 +1,21 @@
+{
+    "name": "tls/web-push-notifications",
+    "description": "Web Push Notifications plugin for WordPress with comprehensive analytics",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Varun Kumar",
+            "email": "varunkumar.mahalingam@example.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.2",
+        "minishlink/web-push": "^10.0"
+    },
+    "autoload": {
+        "classmap": [
+            "includes/"
+        ]
+    }
+}
